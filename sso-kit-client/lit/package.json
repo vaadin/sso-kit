@@ -1,6 +1,6 @@
 {
   "name": "@vaadin/sso-kit-client-lit",
-  "version": "4.1.0-alpha0",
+  "version": "4.1.5",
   "description": "SSO Kit Client Lit",
   "main": "lib/lit/src/index.js",
   "module": "index.js",
